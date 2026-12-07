@@ -1,0 +1,53 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ร้านค้าของฉัน</title>
+<style>
+body {
+  font-family: Arial;
+  background: #f1f3f8;
+  text-align: center;
+  margin: 0;
+}
+header {
+  background: #222;
+  color: white;
+  padding: 25px;
+}
+.product {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 300px;
+}
+button {
+  background: #16a34a;
+  color: white;
+  border: 0;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🛒 ร้านค้าของฉัน</h1>
+<p>ยินดีต้อนรับสู่ร้านค้า</p>
+</header>
+
+<div class="product">
+<h2>สินค้า A</h2>
+<p>ราคา 100 บาท</p>
+<button onclick="alert('ขอบคุณที่สนใจสินค้า!')">
+สั่งซื้อ
+</button>
+</div>
+
+</body>
+</html>
+```
